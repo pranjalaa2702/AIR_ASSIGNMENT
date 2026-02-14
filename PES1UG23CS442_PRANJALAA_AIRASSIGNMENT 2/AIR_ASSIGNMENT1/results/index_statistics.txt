@@ -1,0 +1,8 @@
+Index Statistics Report
+============================================================
+Baseline Index: index/baseline_index.txt
+Preprocessed Index: index/preprocessed_index.txt
+Baseline Size (bytes): 37156894
+Preprocessed Size (bytes): 26904594
+Reduction (bytes): 10252300
+Reduction (%): 27.59%

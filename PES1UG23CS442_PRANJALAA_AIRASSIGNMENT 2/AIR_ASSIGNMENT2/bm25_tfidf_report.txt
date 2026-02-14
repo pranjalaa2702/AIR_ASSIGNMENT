@@ -1,0 +1,314 @@
+
+=== Query 1: 'space exploration nasa' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 421 - Score: 150.321
+2. Doc 113 - Score: 79.754
+3. Doc 651 - Score: 51.275
+4. Doc 452 - Score: 51.115
+5. Doc 148 - Score: 49.828
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 452 - Score: 11.457
+2. Doc 421 - Score: 11.389
+3. Doc 489 - Score: 11.008
+4. Doc 651 - Score: 10.987
+5. Doc 648 - Score: 10.885
+
+Common docs in top-5: {651, 452, 421}
+Docs ranked differently: {113, 148, 648, 489}
+Overlap with TF-IDF top-5: 60.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 452 - Score: 11.034
+k=1.2: Top doc 452 - Score: 11.329
+k=2.0: Top doc 489 - Score: 12.047
+
+-- Varying b (k=1.5) --
+b=0: Top doc 421 - Score: 23.691
+b=0.5: Top doc 421 - Score: 13.533
+b=1.0: Top doc 489 - Score: 10.601
+
+=== Query 2: 'graphics computer rendering' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 713 - Score: 34.972
+2. Doc 719 - Score: 18.395
+3. Doc 839 - Score: 15.493
+4. Doc 718 - Score: 15.254
+5. Doc 935 - Score: 14.211
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 935 - Score: 13.672
+2. Doc 839 - Score: 10.369
+3. Doc 510 - Score: 8.933
+4. Doc 690 - Score: 8.839
+5. Doc 534 - Score: 8.770
+
+Common docs in top-5: {935, 839}
+Docs ranked differently: {690, 534, 713, 718, 510, 719}
+Overlap with TF-IDF top-5: 40.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 839 - Score: 10.225
+k=1.2: Top doc 935 - Score: 12.613
+k=2.0: Top doc 935 - Score: 15.237
+
+-- Varying b (k=1.5) --
+b=0: Top doc 839 - Score: 12.519
+b=0.5: Top doc 935 - Score: 12.255
+b=1.0: Top doc 935 - Score: 15.460
+
+=== Query 3: 'politics guns regulation' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 816 - Score: 47.548
+2. Doc 21 - Score: 38.401
+3. Doc 539 - Score: 27.928
+4. Doc 790 - Score: 26.602
+5. Doc 286 - Score: 20.946
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 790 - Score: 13.481
+2. Doc 271 - Score: 6.356
+3. Doc 170 - Score: 6.095
+4. Doc 21 - Score: 6.068
+5. Doc 644 - Score: 5.969
+
+Common docs in top-5: {21, 790}
+Docs ranked differently: {816, 644, 170, 539, 286, 271}
+Overlap with TF-IDF top-5: 40.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 790 - Score: 10.873
+k=1.2: Top doc 790 - Score: 12.782
+k=2.0: Top doc 790 - Score: 14.527
+
+-- Varying b (k=1.5) --
+b=0: Top doc 816 - Score: 13.414
+b=0.5: Top doc 790 - Score: 13.184
+b=1.0: Top doc 790 - Score: 13.795
+
+=== Query 4: 'baseball world series' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 45 - Score: 18.956
+2. Doc 18 - Score: 14.255
+3. Doc 816 - Score: 14.109
+4. Doc 528 - Score: 12.637
+5. Doc 797 - Score: 12.637
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 2 - Score: 10.642
+2. Doc 557 - Score: 8.238
+3. Doc 607 - Score: 7.514
+4. Doc 895 - Score: 7.449
+5. Doc 191 - Score: 7.257
+
+Common docs in top-5: set()
+Docs ranked differently: {2, 528, 18, 895, 797, 607, 45, 557, 816, 191}
+Overlap with TF-IDF top-5: 0.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 2 - Score: 9.470
+k=1.2: Top doc 2 - Score: 10.366
+k=2.0: Top doc 2 - Score: 11.010
+
+-- Varying b (k=1.5) --
+b=0: Top doc 2 - Score: 9.786
+b=0.5: Top doc 2 - Score: 10.340
+b=1.0: Top doc 2 - Score: 10.962
+
+=== Query 5: 'medical health treatment' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 746 - Score: 246.886
+2. Doc 435 - Score: 156.486
+3. Doc 780 - Score: 35.606
+4. Doc 816 - Score: 35.145
+5. Doc 56 - Score: 19.744
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 746 - Score: 15.028
+2. Doc 56 - Score: 13.142
+3. Doc 435 - Score: 9.995
+4. Doc 530 - Score: 9.969
+5. Doc 258 - Score: 9.672
+
+Common docs in top-5: {56, 746, 435}
+Docs ranked differently: {816, 258, 530, 780}
+Overlap with TF-IDF top-5: 60.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 746 - Score: 13.117
+k=1.2: Top doc 746 - Score: 14.547
+k=2.0: Top doc 746 - Score: 15.697
+
+-- Varying b (k=1.5) --
+b=0: Top doc 746 - Score: 26.918
+b=0.5: Top doc 746 - Score: 17.457
+b=1.0: Top doc 56 - Score: 14.018
+
+=== Query 6: 'used car sale' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 42 - Score: 31.838
+2. Doc 325 - Score: 30.702
+3. Doc 816 - Score: 25.491
+4. Doc 68 - Score: 21.225
+5. Doc 478 - Score: 21.225
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 66 - Score: 12.449
+2. Doc 416 - Score: 11.085
+3. Doc 255 - Score: 8.982
+4. Doc 428 - Score: 8.429
+5. Doc 376 - Score: 7.535
+
+Common docs in top-5: set()
+Docs ranked differently: {66, 68, 325, 478, 416, 42, 428, 816, 376, 255}
+Overlap with TF-IDF top-5: 0.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 66 - Score: 9.417
+k=1.2: Top doc 66 - Score: 11.673
+k=2.0: Top doc 66 - Score: 13.561
+
+-- Varying b (k=1.5) --
+b=0: Top doc 66 - Score: 11.389
+b=0.5: Top doc 66 - Score: 12.074
+b=1.0: Top doc 66 - Score: 12.850
+
+=== Query 7: 'mac hardware troubleshooting' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 713 - Score: 43.462
+2. Doc 114 - Score: 15.034
+3. Doc 826 - Score: 15.034
+4. Doc 619 - Score: 14.526
+5. Doc 823 - Score: 13.277
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 969 - Score: 11.488
+2. Doc 823 - Score: 9.189
+3. Doc 925 - Score: 6.477
+4. Doc 826 - Score: 6.168
+5. Doc 614 - Score: 6.129
+
+Common docs in top-5: {826, 823}
+Docs ranked differently: {114, 713, 614, 969, 619, 925}
+Overlap with TF-IDF top-5: 40.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 969 - Score: 8.650
+k=1.2: Top doc 969 - Score: 10.758
+k=2.0: Top doc 969 - Score: 12.537
+
+-- Varying b (k=1.5) --
+b=0: Top doc 713 - Score: 13.490
+b=0.5: Top doc 969 - Score: 9.978
+b=1.0: Top doc 969 - Score: 13.581
+
+=== Query 8: 'forsale electronics gadgets' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 176 - Score: 10.074
+2. Doc 628 - Score: 10.074
+3. Doc 262 - Score: 8.612
+4. Doc 342 - Score: 8.612
+5. Doc 953 - Score: 8.612
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 953 - Score: 8.575
+2. Doc 628 - Score: 7.907
+3. Doc 262 - Score: 7.544
+4. Doc 342 - Score: 7.260
+5. Doc 775 - Score: 7.145
+
+Common docs in top-5: {342, 953, 628, 262}
+Docs ranked differently: {176, 775}
+Overlap with TF-IDF top-5: 80.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 628 - Score: 6.309
+k=1.2: Top doc 953 - Score: 7.866
+k=2.0: Top doc 953 - Score: 9.637
+
+-- Varying b (k=1.5) --
+b=0: Top doc 176 - Score: 7.196
+b=0.5: Top doc 628 - Score: 7.655
+b=1.0: Top doc 953 - Score: 9.872
+
+=== Query 9: 'autos car engine maintenance' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 42 - Score: 31.838
+2. Doc 376 - Score: 25.405
+3. Doc 370 - Score: 24.146
+4. Doc 68 - Score: 21.225
+5. Doc 478 - Score: 21.225
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 433 - Score: 13.284
+2. Doc 376 - Score: 12.399
+3. Doc 383 - Score: 9.083
+4. Doc 742 - Score: 8.758
+5. Doc 189 - Score: 8.743
+
+Common docs in top-5: {376}
+Docs ranked differently: {68, 478, 742, 42, 433, 370, 189, 383}
+Overlap with TF-IDF top-5: 20.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 433 - Score: 10.302
+k=1.2: Top doc 433 - Score: 12.538
+k=2.0: Top doc 433 - Score: 14.329
+
+-- Varying b (k=1.5) --
+b=0: Top doc 433 - Score: 12.143
+b=0.5: Top doc 433 - Score: 12.880
+b=1.0: Top doc 433 - Score: 13.715
+
+=== Query 10: 'space telescope discovery' ===
+
+Top 5 TF-IDF doc IDs & scores:
+1. Doc 421 - Score: 102.513
+2. Doc 113 - Score: 61.403
+3. Doc 452 - Score: 30.963
+4. Doc 651 - Score: 25.585
+5. Doc 148 - Score: 20.468
+
+Top 5 BM25 doc IDs & scores:
+1. Doc 625 - Score: 13.118
+2. Doc 452 - Score: 7.657
+3. Doc 84 - Score: 7.201
+4. Doc 763 - Score: 7.083
+5. Doc 808 - Score: 6.618
+
+Common docs in top-5: {452}
+Docs ranked differently: {625, 113, 148, 84, 421, 808, 763, 651}
+Overlap with TF-IDF top-5: 20.00%
+
+-- Varying k (b=0.75) --
+k=0.5: Top doc 625 - Score: 10.016
+k=1.2: Top doc 625 - Score: 12.329
+k=2.0: Top doc 625 - Score: 14.242
+
+-- Varying b (k=1.5) --
+b=0: Top doc 452 - Score: 13.790
+b=0.5: Top doc 625 - Score: 11.291
+b=1.0: Top doc 625 - Score: 15.698
+
+=== Overall Statistics ===
+Per-query TF-IDF vs BM25 overlap (%):
+Query 1: 60.00%
+Query 2: 40.00%
+Query 3: 40.00%
+Query 4: 0.00%
+Query 5: 60.00%
+Query 6: 0.00%
+Query 7: 40.00%
+Query 8: 80.00%
+Query 9: 20.00%
+Query 10: 20.00%
+Average overlap across all queries: 36.00%

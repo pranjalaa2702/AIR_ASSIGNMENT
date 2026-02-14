@@ -1,0 +1,102 @@
+Query 1: action
+Latency (no skip): 0.000029
+Latency (skip): 0.000009
+Reduction: 0.000021
+Results Count: 7025
+------------------------------------------------------------
+Query 2: comedy romance
+Latency (no skip): 0.002804
+Latency (skip): 0.004464
+Reduction: -0.001660
+Results Count: 321
+------------------------------------------------------------
+Query 3: action OR thriller
+Latency (no skip): 0.001135
+Latency (skip): 0.000976
+Reduction: 0.000159
+Results Count: 12133
+------------------------------------------------------------
+Query 4: action XOR comedy
+Latency (no skip): 0.002055
+Latency (skip): 0.001819
+Reduction: 0.000236
+Results Count: 27338
+------------------------------------------------------------
+Query 5: NOT horror
+Latency (no skip): 0.001391
+Latency (skip): 0.001213
+Reduction: 0.000179
+Results Count: 101892
+------------------------------------------------------------
+Query 6: acton thiller
+Latency (no skip): 0.000215
+Latency (skip): 0.000023
+Reduction: 0.000192
+Results Count: 0
+------------------------------------------------------------
+Query 7: science fiction
+Latency (no skip): 0.000583
+Latency (skip): 0.000692
+Reduction: -0.000109
+Results Count: 2445
+------------------------------------------------------------
+Query 8: drama
+Latency (no skip): 0.000025
+Latency (skip): 0.000008
+Reduction: 0.000017
+Results Count: 26189
+------------------------------------------------------------
+Query 9: romantic comedy
+Latency (no skip): 0.002917
+Latency (skip): 0.002285
+Reduction: 0.000632
+Results Count: 3093
+------------------------------------------------------------
+Query 10: adventure OR fantasy
+Latency (no skip): 0.000556
+Latency (skip): 0.000433
+Reduction: 0.000123
+Results Count: 5436
+------------------------------------------------------------
+Query 11: crime AND mystery
+Latency (no skip): 0.000502
+Latency (skip): 0.000707
+Reduction: -0.000206
+Results Count: 227
+------------------------------------------------------------
+Query 12: family OR animation
+Latency (no skip): 0.000828
+Latency (skip): 0.000660
+Reduction: 0.000167
+Results Count: 9057
+------------------------------------------------------------
+Query 13: NOT western
+Latency (no skip): 0.001260
+Latency (skip): 0.001091
+Reduction: 0.000169
+Results Count: 104263
+------------------------------------------------------------
+Query 14: historical drama
+Latency (no skip): 0.001617
+Latency (skip): 0.002564
+Reduction: -0.000947
+Results Count: 1027
+------------------------------------------------------------
+Query 15: scifi fantazy
+Latency (no skip): 0.000154
+Latency (skip): 0.000037
+Reduction: 0.000116
+Results Count: 0
+------------------------------------------------------------
+Queries with skip-list latency reduction:
+- action | Reduction: 0.000021 | Results: 7025
+- action OR thriller | Reduction: 0.000159 | Results: 12133
+- action XOR comedy | Reduction: 0.000236 | Results: 27338
+- NOT horror | Reduction: 0.000179 | Results: 101892
+- acton thiller | Reduction: 0.000192 | Results: 0
+- drama | Reduction: 0.000017 | Results: 26189
+- romantic comedy | Reduction: 0.000632 | Results: 3093
+- adventure OR fantasy | Reduction: 0.000123 | Results: 5436
+- family OR animation | Reduction: 0.000167 | Results: 9057
+- NOT western | Reduction: 0.000169 | Results: 104263
+- scifi fantazy | Reduction: 0.000116 | Results: 0
